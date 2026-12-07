@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi</title>
+
+    <!-- Pustaka AOS: CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0 auto;
+            max-width: 1200px;
+            padding: 0 15px;
+            font-family: Arial, sans-serif;
+            font-size: 12pt;
+            color: #333444;
+            background-color: rgb(108, 32, 32);
+        }
+
+        .kepala {
+            background-color: antiquewhite;
+            text-align: center;
+            color: black;
+            padding: 20px 10px;
+        }
+
+        h1 {
+            margin: 0;
+            padding: 10px;
+        }
+
+        .menu {
+            background-color: rgb(206, 181, 149);
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .menu ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            list-style: none;
+            padding: 12px;
+            margin: 0;
+            gap: 20px;
+        }
+
+        .menu a {
+            color: #7b2525;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: inline-block;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            color: white;
+            background-color: #7b2525;
+            border-radius: 5px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            align-items: stretch;
+            width: 100%;
+            padding: 20px 0;
+        }
+
+        .samping {
+            background-color: aliceblue;
+            color: #7b2525;
+            width: 30%;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .samping .profil {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            display: block;
+            margin: 15px auto;
+            border-radius: 8px;
+        }
+
+        .samping h3 {
+            background-color: beige;
+            color: #7b2525;
+            padding: 10px;
+        }
+
+        .tengah {
+            flex: 1;
+            min-width: 0;
+            background-color: beige;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .konten-tambahan {
+            background-color: #fffaf0;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+
+        .kaki {
+            color: beige;
+            font-size: 16px;
+            text-align: center;
+            padding: 15px;
+        }
+
+        section {
+            scroll-margin-top: 80px;
+        }
+
+        @media (max-width: 576px) {
+            body {
+                width: 100%;
+                padding: 0 10px;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .samping {
+                width: 100%;
+            }
+
+            .tengah {
+                width: 100%;
+            }
+
+            .menu ul {
+                gap: 5px;
+            }
+
+            .menu a {
+                padding: 8px;
+                font-size: 14px;
+            }
+
+            .kepala h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="kepala" id="beranda" data-aos="fade-down">
+        <h1>Profil Pribadi</h1>
+        <p>Selamat Datang di Website Saya</p>
+    </header>
+
+    <!-- Menu Navigasi -->
+    <nav class="menu" data-aos="fade-down" data-aos-delay="200">
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#artikel">Artikel</a></li>
+            <li><a href="#porto">Portofolio</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- Bagian Konten -->
+    <main class="container">
+
+        <!-- Sidebar -->
+        <aside class="samping" id="profil" data-aos="fade-right">
+            <h3>Tentang Penulis</h3>
+
+            <img src="asset/img.jpg.jpeg"
+                 class="profil"
+                 alt="Tentang penulis">
+
+            <p>
+                Halo! Selamat datang di website profil pribadi saya.
+                Website ini dibuat sebagai latihan desain web
+                menggunakan HTML, CSS, dan JavaScript.
+            </p>
+        </aside>
+
+        <!-- Konten Utama -->
+        <div class="tengah" data-aos="fade-left">
+
+            <section id="artikel">
+                <h3>Konten dan Artikel</h3>
+                <p>
+                    Website ini merupakan halaman profil pribadi
+                    yang berisi informasi, artikel, dan berbagai
+                    kegiatan yang saya kerjakan.
+                </p>
+            </section>
+
+            <section class="konten-tambahan" id="porto" data-aos="zoom-in">
+                <h3>Portofolio</h3>
+                <p>
+                    Bagian ini dapat digunakan untuk menampilkan
+                    hasil karya, tugas kuliah, dan proyek desain web.
+                </p>
+            </section>
+
+            <section class="konten-tambahan" id="kontak" data-aos="fade-up">
+                <h3>Kontak</h3>
+                <p>
+                    Terima kasih telah mengunjungi website profil pribadi saya.
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="kaki" data-aos="fade-up">
+        <h3><span id="tahun"></span> Profil Pribadi - Latihan Desain Web</h3>
+    </footer>
+
+    <!-- Pustaka AOS: JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- JavaScript -->
+    <script>
+        // Mengaktifkan animasi AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Menampilkan tahun secara otomatis
+        document.getElementById("tahun").textContent =
+            new Date().getFullYear();
+
+        // Efek smooth scroll pada menu navigasi
+        document.querySelectorAll('.menu a').forEach(function(link) {
+            link.addEventListener('click', function(event) {
+                const tujuan = document.querySelector(this.getAttribute('href'));
+
+                if (tujuan) {
+                    event.preventDefault();
+                    tujuan.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
